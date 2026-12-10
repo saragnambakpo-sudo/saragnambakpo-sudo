@@ -1,7 +1,7 @@
 Bonjour, je suis Sara Gnambakpo 👋
 
 Développeuse Web — Front-end React / PHP
-📍 Basée à Parakou, Bénin
+ Basée à Parakou, Bénin
 Jeune diplômée en Informatique de Gestion (IUT, Université de Parakou), passionnée par le développement web moderne et la conception d'applications utiles. Formée en React, JavaScript, PHP (MVC/CRUD) et bases de données, avec une expérience pratique acquise en stage chez LIGHT Innovation (intégration front-end React/Bootstrap et consommation d'API REST Laravel).
 
 🛠️ Compétences & Technologies
